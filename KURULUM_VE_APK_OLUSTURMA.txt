@@ -1,0 +1,31 @@
+====================================================================
+  SaPOS CALLER v1.0 — KENDİ ANDROID CALLER ID UYGULAMAMIZ
+====================================================================
+
+1. BİLGİSAYARA HİÇBİR PROGRAM KURMADAN APK OLUŞTURMA (ÖNERİLEN - 2 DK)
+--------------------------------------------------------------------
+1) Ücretsiz bir GitHub hesabına girip yeni bir depo (Repository) açın
+   (Örn: "sapos-caller", Private/Gizli seçebilirsiniz).
+2) Bu ZIP içindeki tüm dosya ve klasörleri (.github klasörü dahil)
+   o depoya yükleyin.
+3) Üstten "Actions" sekmesine tıklayın -> "SaPOS Caller APK Derle"
+   otomatik çalışacak (~1-2 dakika).
+4) Yeşil tik olunca içine girip en alttaki "SaPOS-Caller-v1.0-APK"
+   dosyasını indirin ve Android telefona kurun.
+
+2. ANDROID STUDIO İLE APK OLUŞTURMA
+--------------------------------------------------------------------
+1) Bu klasörü Android Studio ile açın (Gradle senkronizasyonunu bekleyin).
+2) Üst menüden: Build -> Build Bundle(s) / APK(s) -> Build APK(s) tıklayın.
+3) Oluşan APK: app/build/outputs/apk/debug/app-debug.apk
+
+3. TELEFONDA KURULUM & EŞLEŞTİRME (30 SANİYE)
+--------------------------------------------------------------------
+1) SaPOS-Caller-v1.0.apk dosyasını işletme Android telefonuna kurun.
+2) Uygulamayı açıp "1. İzinleri Ver" (Telefon + Arama Kaydı + Bildirim)
+   ve "2. Pil Kısıtsız" tuşlarına basın.
+3) Kasa bilgisayarında SaPOS -> 7. Ayarlar -> 2. Donanım & Ağ ->
+   "SaPOS Caller — Cep Telefonu Arama Aktarımı" kartından "QR Eşleştir"
+   kodunu telefon kamerasından okutun (veya Kasa IP adresini elle yazın).
+4) "Bağlantı Testi" ve "Test Çağrısı" ile kasa ekranına düştüğünü doğrulayıp
+   "ARAMA AKTARIMI: AÇIK (BAŞLAT)" tuşuna basın.
